@@ -1,3 +1,8 @@
+# 前準備
+
+　JDKをインストールして、環境変数JAVA_HOMEの設定はしておいてください。どこかでNGになります。あと、JDK9だと、springの起動に失敗するかもしれないのでJDK8がよいと思います。
+
+
 # [posh-gvm](https://github.com/flofreud/posh-gvm)のインストール
 
 　PowerShellを管理者権限で実行し、
