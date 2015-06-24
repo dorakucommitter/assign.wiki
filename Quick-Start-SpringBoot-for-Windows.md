@@ -19,7 +19,7 @@
 
     > Set-ExecutionPolicy Restricted
 
-で設定を戻せますが、戻すとgvmコマンドやspringコマンドが使えなくなります。セキュリティポリシーの詳細はhttp://go.microsoft.com/fwlink/?LinkID=135170参照らしい。
+で設定を戻せますが、戻すとgvmコマンドやspringコマンドが使えなくなります。セキュリティポリシーの詳細はhttp://go.microsoft.com/fwlink/?LinkID=135170 参照らしい。
 
 
 # SpringBootのインストール
