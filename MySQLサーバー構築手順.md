@@ -48,7 +48,7 @@ character-set-server = utf8
 
 ## MySQLのサービススタート
 ```
-[vagrant@vagrant-centos65 ~]$ sudo service mysql start
+[vagrant@vagrant-centos65 ~]$ sudo service mysqld start
 ```
 
 ## OS起動時、MySQLのサービスを自動起動する設定
